@@ -1,0 +1,395 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "word": "abandon",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/əˈbændən/", "us": "/əˈbændən/" },
+      "vowelPattern": "a-a",
+      "wordRoot": "词筋：ab-(away) + bandon(control) = 失去控制 → 放弃",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "放弃；遗弃" }],
+        "senior": [
+          { "pos": "v.", "meaning": "放弃；遗弃；抛弃" },
+          { "pos": "n.", "meaning": "放任；狂热" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 2,
+      "word": "ability",
+      "level": "初中一年级",
+      "phonetic": { "uk": "/əˈbɪlɪti/", "us": "/əˈbɪlɪti/" },
+      "vowelPattern": "a-i-i",
+      "wordRoot": "词筋：able(能够) + -ity(名词后缀) = 能力",
+      "definitions": {
+        "junior": [{ "pos": "n.", "meaning": "能力；才能" }],
+        "senior": [{ "pos": "n.", "meaning": "能力；才干；技能" }],
+        "cet4": [{ "pos": "n.", "meaning": "能力；才能；技巧" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 3,
+      "word": "absolute",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ˈæbsəluːt/", "us": "/ˈæbsəluːt/" },
+      "vowelPattern": "a-o-u",
+      "wordRoot": "词筋：ab-(away) + solut(loosen) = 完全松开 → 绝对的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "绝对的；完全的；确实的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "绝对的；完全的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "绝对的；专制的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 4,
+      "word": "absorb",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/əbˈzɔːb/", "us": "/əbˈzɔːrb/" },
+      "vowelPattern": "a-o",
+      "wordRoot": "词筋：ab-(into) + sorb(suck) = 吸入 → 吸收",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "吸收；吸引" }],
+        "senior": [
+          { "pos": "v.", "meaning": "吸收；吸引；使全神贯注" }
+        ],
+        "cet4": [{ "pos": "v.", "meaning": "吸收；吸引注意力" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 5,
+      "word": "accurate",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ˈækjərət/", "us": "/ˈækjərət/" },
+      "vowelPattern": "a-u-a",
+      "wordRoot": "词筋：ac-(to) + cur(care) + -ate = 用心做到 → 精确的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "精确的；准确的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "精确的；准确无误的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "精确的；正确无误的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 6,
+      "word": "achieve",
+      "level": "初中二年级",
+      "phonetic": { "uk": "/əˈtʃiːv/", "us": "/əˈtʃiːv/" },
+      "vowelPattern": "a-ie",
+      "wordRoot": "词筋：a-(to) + chieve(head) = 到达顶端 → 实现；达到",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "实现；达到；取得" }],
+        "senior": [{ "pos": "v.", "meaning": "实现；完成；达到" }],
+        "cet4": [{ "pos": "v.", "meaning": "取得；实现；达到" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 7,
+      "word": "adapt",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/əˈdæpt/", "us": "/əˈdæpt/" },
+      "vowelPattern": "a-a",
+      "wordRoot": "词筋：ad-(to) + apt(fit) = 使适合 → 适应；改编",
+      "definitions": {
+        "junior": [],
+        "senior": [
+          { "pos": "v.", "meaning": "适应；改编；改写" }
+        ],
+        "cet4": [{ "pos": "v.", "meaning": "使适应；改编" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 8,
+      "word": "admire",
+      "level": "初中三年级",
+      "phonetic": { "uk": "/ədˈmaɪə(r)/", "us": "/ədˈmaɪər/" },
+      "vowelPattern": "a-i-e",
+      "wordRoot": "词筋：ad-(at) + mire(wonder) = 对…感到惊奇 → 钦佩；欣赏",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "钦佩；羡慕；欣赏" }],
+        "senior": [{ "pos": "v.", "meaning": "钦佩；赞美；欣赏" }],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 9,
+      "word": "adventure",
+      "level": "初中二年级",
+      "phonetic": { "uk": "/ədˈventʃə(r)/", "us": "/ədˈventʃər/" },
+      "vowelPattern": "a-e-u-e",
+      "wordRoot": "词筋：ad-(to) + vent(come) + -ure = 向前走 → 冒险",
+      "definitions": {
+        "junior": [
+          { "pos": "n.", "meaning": "冒险；奇遇" },
+          { "pos": "v.", "meaning": "冒险" }
+        ],
+        "senior": [{ "pos": "n.", "meaning": "冒险；冒险经历" }],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 10,
+      "word": "affect",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/əˈfekt/", "us": "/əˈfekt/" },
+      "vowelPattern": "a-e",
+      "wordRoot": "词筋：af-(to) + fect(do/make) = 作用于 → 影响；感动",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "影响；感动" }],
+        "senior": [
+          { "pos": "v.", "meaning": "影响；感动；侵袭" }
+        ],
+        "cet4": [{ "pos": "v.", "meaning": "影响；感动；假装" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 11,
+      "word": "ancient",
+      "level": "初中三年级",
+      "phonetic": { "uk": "/ˈeɪnʃənt/", "us": "/ˈeɪnʃənt/" },
+      "vowelPattern": "ai-ie",
+      "wordRoot": "词筋：ante-(before) → 在之前的 → 古代的",
+      "definitions": {
+        "junior": [{ "pos": "adj.", "meaning": "古代的；古老的" }],
+        "senior": [
+          { "pos": "adj.", "meaning": "古代的；古老的；年老的" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 12,
+      "word": "anxiety",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/æŋˈzaɪəti/", "us": "/æŋˈzaɪəti/" },
+      "vowelPattern": "a-ai-e-i",
+      "wordRoot": "词筋：anxi(choke) + -ety = 被掐住喉咙的感觉 → 焦虑",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "n.", "meaning": "焦虑；渴望；担心" }],
+        "cet4": [{ "pos": "n.", "meaning": "焦虑；忧虑；渴望" }],
+        "cet6": [{ "pos": "n.", "meaning": "焦虑；渴望" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 13,
+      "word": "apparent",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/əˈpærənt/", "us": "/əˈpærənt/" },
+      "vowelPattern": "a-a-e",
+      "wordRoot": "词筋：ap-(to) + par(appear) + -ent = 显现出来的 → 明显的；表面上的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "明显的；表面上的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "明显的；显然的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "表面上的；明显的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 14,
+      "word": "appreciate",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/əˈpriːʃieɪt/", "us": "/əˈpriːʃieɪt/" },
+      "vowelPattern": "a-e-ia-e",
+      "wordRoot": "词筋：ap-(to) + preci(price) + -ate = 给出价值 → 欣赏；感激",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "欣赏；感激；理解" }],
+        "senior": [
+          { "pos": "v.", "meaning": "欣赏；感激；理解；增值" }
+        ],
+        "cet4": [{ "pos": "v.", "meaning": "欣赏；感激；领会" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 15,
+      "word": "atmosphere",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/ˈætməsfɪə(r)/", "us": "/ˈætməsfɪr/" },
+      "vowelPattern": "a-o-e-e",
+      "wordRoot": "词筋：atmo(vapor) + sphere(ball) = 气球 → 大气层；气氛",
+      "definitions": {
+        "junior": [{ "pos": "n.", "meaning": "大气层；气氛" }],
+        "senior": [
+          { "pos": "n.", "meaning": "大气；大气层；气氛；环境" }
+        ],
+        "cet4": [{ "pos": "n.", "meaning": "大气；气氛" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 16,
+      "word": "benefit",
+      "level": "初中三年级",
+      "phonetic": { "uk": "/ˈbenɪfɪt/", "us": "/ˈbenɪfɪt/" },
+      "vowelPattern": "e-e-i",
+      "wordRoot": "词筋：bene-(good) + fit(do) = 做好事 → 利益；好处",
+      "definitions": {
+        "junior": [
+          { "pos": "n.", "meaning": "利益；好处" },
+          { "pos": "v.", "meaning": "有益于；受益" }
+        ],
+        "senior": [
+          { "pos": "n.", "meaning": "利益；好处；津贴" },
+          { "pos": "v.", "meaning": "有益于；得益" }
+        ],
+        "cet4": [{ "pos": "n.", "meaning": "利益；好处；救济金" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 17,
+      "word": "brilliant",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/ˈbrɪliənt/", "us": "/ˈbrɪliənt/" },
+      "vowelPattern": "i-ia",
+      "wordRoot": "词筋：brill(shine) + -iant = 闪闪发光的 → 才华横溢的；光辉的",
+      "definitions": {
+        "junior": [{ "pos": "adj.", "meaning": "才华横溢的；光辉的" }],
+        "senior": [
+          { "pos": "adj.", "meaning": "才华横溢的；光辉灿烂的；极好的" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 18,
+      "word": "challenge",
+      "level": "初中二年级",
+      "phonetic": { "uk": "/ˈtʃælɪndʒ/", "us": "/ˈtʃælɪndʒ/" },
+      "vowelPattern": "a-e-e",
+      "wordRoot": "词筋：cal(call) + lenge = 大声呼叫 → 挑战；质疑",
+      "definitions": {
+        "junior": [
+          { "pos": "n.", "meaning": "挑战；质疑" },
+          { "pos": "v.", "meaning": "挑战；质疑" }
+        ],
+        "senior": [
+          { "pos": "n.", "meaning": "挑战；艰巨任务" },
+          { "pos": "v.", "meaning": "向…挑战；对…提出质疑" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 19,
+      "word": "conscious",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ˈkɒnʃəs/", "us": "/ˈkɑːnʃəs/" },
+      "vowelPattern": "o-io",
+      "wordRoot": "词筋：con-(together) + sci(know) + -ous = 共同知晓 → 有意识的；自觉的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "有意识的；自觉的；神志清醒的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "意识到的；有意的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "有意识的；自觉的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 20,
+      "word": "curious",
+      "level": "初中三年级",
+      "phonetic": { "uk": "/ˈkjʊəriəs/", "us": "/ˈkjʊriəs/" },
+      "vowelPattern": "u-io",
+      "wordRoot": "词筋：curi(care) + -ous = 非常在意 → 好奇的；奇特的",
+      "definitions": {
+        "junior": [{ "pos": "adj.", "meaning": "好奇的；奇特的" }],
+        "senior": [
+          { "pos": "adj.", "meaning": "好奇的；求知欲强的；奇特的" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 21,
+      "word": "determine",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/dɪˈtɜːmɪn/", "us": "/dɪˈtɜːrmɪn/" },
+      "vowelPattern": "e-e-i-e",
+      "wordRoot": "词筋：de-(completely) + termin(end) + -e = 彻底结束 → 决定；确定",
+      "definitions": {
+        "junior": [{ "pos": "v.", "meaning": "决定；确定；查明" }],
+        "senior": [
+          { "pos": "v.", "meaning": "决定；确定；下决心；测定" }
+        ],
+        "cet4": [{ "pos": "v.", "meaning": "决定；确定；决心" }],
+        "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 22,
+      "word": "efficient",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ɪˈfɪʃnt/", "us": "/ɪˈfɪʃnt/" },
+      "vowelPattern": "e-i-ie",
+      "wordRoot": "词筋：ef-(out) + fici(do) + -ent = 做出成效 → 高效的；有能力的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "高效的；有能力的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "效率高的；有能力的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "效率高的；有效的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 23,
+      "word": "enormous",
+      "level": "高中一年级",
+      "phonetic": { "uk": "/ɪˈnɔːməs/", "us": "/ɪˈnɔːrməs/" },
+      "vowelPattern": "e-o-ou",
+      "wordRoot": "词筋：e-(out) + norm(rule) + -ous = 超出规则 → 巨大的；庞大的",
+      "definitions": {
+        "junior": [{ "pos": "adj.", "meaning": "巨大的；庞大的" }],
+        "senior": [
+          { "pos": "adj.", "meaning": "巨大的；庞大的；极大的" }
+        ],
+        "cet4": [], "cet6": [], "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 24,
+      "word": "essential",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ɪˈsenʃl/", "us": "/ɪˈsenʃl/" },
+      "vowelPattern": "e-e-ia",
+      "wordRoot": "词筋：esse(be/exist) + -ntial = 存在的核心 → 必要的；本质的",
+      "definitions": {
+        "junior": [],
+        "senior": [
+          { "pos": "adj.", "meaning": "必要的；本质的；基本的" },
+          { "pos": "n.", "meaning": "要素；必需品" }
+        ],
+        "cet4": [{ "pos": "adj.", "meaning": "必要的；基本的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "必不可少的；本质的" }],
+        "toefl": [], "gre": []
+      }
+    },
+    {
+      "id": 25,
+      "word": "flexible",
+      "level": "高中二年级",
+      "phonetic": { "uk": "/ˈfleksɪbl/", "us": "/ˈfleksɪbl/" },
+      "vowelPattern": "e-i-e",
+      "wordRoot": "词筋：flex(bend) + -ible = 能弯曲的 → 灵活的；柔韧的",
+      "definitions": {
+        "junior": [],
+        "senior": [{ "pos": "adj.", "meaning": "灵活的；柔韧的；易弯曲的" }],
+        "cet4": [{ "pos": "adj.", "meaning": "灵活的；柔韧的" }],
+        "cet6": [{ "pos": "adj.", "meaning": "灵活的；可变通的" }],
+        "toefl": [], "gre": []
+      }
+    }
+  ]
+}
